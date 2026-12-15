@@ -1,0 +1,27 @@
+# Python 3.12（實測：Windows 11 x64 Python 3.12.10；Linux x86_64 Python 3.12 的 wheel 已用 pip --dry-run --platform manylinux 解析通過）
+# 先從 PyTorch 官方 cu128 索引裝 torch／torchvision（Windows、Linux、Colab 同一行）：
+#   python -m pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
+# 再裝其餘：
+#   python -m pip install -r requirements.txt
+# 完整鎖定版本（含相依套件）見 requirements-lock.txt。
+torch==2.11.0
+torchvision==0.26.0
+numpy==2.2.6
+opencv-python==5.0.0.93
+shapely==2.2.0
+scikit-learn==1.9.1
+scipy==1.18.1
+pandas==3.0.6
+pillow==12.3.0
+PyYAML==6.0.3
+ultralytics==8.4.201
+timm==1.0.31
+transformers==4.57.6
+tokenizers==0.22.2
+huggingface_hub==0.36.2
+safetensors==0.8.0
+bert-score==0.3.13
+matplotlib==3.11.2
+psutil==7.2.2
+tqdm==4.70.1
+nvidia-ml-py==13.615.71

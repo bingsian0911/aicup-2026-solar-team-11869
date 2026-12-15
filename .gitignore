@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+/data/
+/out/
+/logs/
+/weights/
+/train_data/
+/checksums/
+/frozen/*
+!/frozen/vlm_labels/
+/frozen/vlm_labels/*
+!/frozen/vlm_labels/*.py
